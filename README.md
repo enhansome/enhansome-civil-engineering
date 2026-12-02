@@ -122,8 +122,8 @@
 
 ## Structural Simulation Software
 
-* [Kratos Multiphysics](https://github.com/KratosMultiphysics/Kratos) ⭐ 1,418 | 🐛 771 | 🌐 C++ | 📅 2026-12-01 - Open-source C++/Python framework for parallel multiphysics simulation, including structural, fluid, geomechanics, and DEM applications.
-* [AgentFEM](https://github.com/haoming-luo/agentfem) ⭐ 42 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - Open-source FEniCSx-based finite-element workflows for solid mechanics, thermoelasticity, and vibration, with Python models, command-line runs, and result verification.
+* [Kratos Multiphysics](https://github.com/KratosMultiphysics/Kratos) ⭐ 1,418 | 🐛 770 | 🌐 C++ | 📅 2026-12-02 - Open-source C++/Python framework for parallel multiphysics simulation, including structural, fluid, geomechanics, and DEM applications.
+* [AgentFEM](https://github.com/haoming-luo/agentfem) ⭐ 42 | 🐛 4 | 🌐 Python | 📅 2026-12-02 - Open-source FEniCSx-based finite-element workflows for solid mechanics, thermoelasticity, and vibration, with Python models, command-line runs, and result verification.
 * [Ansys](https://www.ansys.com/) - Multiphysics simulation software.
 * [Abaqus](https://www.3ds.com/products/simulia/abaqus) - Finite element analysis software.
 * [LS-DYNA](https://www.ansys.com/products/structures/ansys-ls-dyna) - Dynamic and nonlinear simulation software.
@@ -158,7 +158,7 @@
 * [Slide2](https://www.rocscience.com/software/slide2) - 2D limit equilibrium slope stability analysis for soil and rock slopes, embankments, and retaining walls.
 * [GEO5](https://www.finesoftware.eu/geotechnical-software/) - Suite of geotechnical programs for foundations, retaining walls, slopes, piles, excavations, and tunnels.
 * [Leapfrog Works](https://www.seequent.com/products-solutions/leapfrog-works/) - 3D geological modeling of ground conditions for civil and infrastructure projects.
-* [X Slope](https://github.com/njones61/xslope) ⭐ 52 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Open-source python package for seepage and slope stability analysis
+* [X Slope](https://github.com/njones61/xslope) ⭐ 53 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - Open-source python package for seepage and slope stability analysis
 * [DEEPSOIL](https://deepsoil.cee.illinois.edu/) - 1D site response analysis in the time and frequency domains.
 * [OPTUM G2/G3](https://optumce.com/) - Geotechnical finite element and limit analysis in 2D and 3D.
 * [ZSoil](https://www.zsoil.com/) - Finite element analysis for soil-structure interaction.
@@ -229,9 +229,9 @@
 
 ## BIM & Digital Twins
 
-* [BIM Craft](https://github.com/IPedrax/BIMCraft) ⭐ 1,259 | 🐛 107 | 🌐 Rust | 📅 2026-12-01 - Open-Source BIM software for AEC workflows with support for Revit and IFC files.
-* [That Open Engine](https://github.com/ThatOpen/engine_components) ⭐ 767 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-23 - Open-source TypeScript components for building browser-based BIM and IFC applications.
-* [House Planner](https://github.com/egmalt/house-planner) ⭐ 424 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-01 - Open-source self-hosted web planner for a private house: true-scale 2D plan, 3D view, satellite site overlay, sewer, electrical, water and underfloor heating layouts with design checks, and a bill of materials.
+* [BIM Craft](https://github.com/IPedrax/BIMCraft) ⭐ 1,284 | 🐛 117 | 🌐 Rust | 📅 2026-12-02 - Open-Source BIM software for AEC workflows with support for Revit and IFC files.
+* [That Open Engine](https://github.com/ThatOpen/engine_components) ⭐ 769 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-23 - Open-source TypeScript components for building browser-based BIM and IFC applications.
+* [House Planner](https://github.com/egmalt/house-planner) ⭐ 425 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-01 - Open-source self-hosted web planner for a private house: true-scale 2D plan, 3D view, satellite site overlay, sewer, electrical, water and underfloor heating layouts with design checks, and a bill of materials.
 * [ifc-bonsai-mcp](https://github.com/Show2Instruct/ifc-bonsai-mcp) ⭐ 72 | 🐛 0 | 🌐 Python | 📅 2026-07-10 - Model Context Protocol server that connects LLMs to IFC-based BIM authoring workflows in Blender through Bonsai.
 * [Bonsai-mcp](https://github.com/JotaDeRodriguez/Bonsai_mcp) ⭐ 70 | 🐛 2 | 🌐 Python | 📅 2026-09-06 - Model Context Protocol server for Blender and Bonsai that lets LLMs inspect, query, and modify IFC models.
 * [ifcMCP](https://github.com/smartaec/ifcMCP) ⭐ 35 | 🐛 1 | 🌐 Python | 📅 2025-06-08 - Model Context Protocol server built on IfcOpenShell that lets LLM agents query entities and properties in IFC files.
@@ -432,9 +432,9 @@
 
 ## Project Management
 
-* [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) ⭐ 1,532 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-01 - Open-source construction cost estimation and project management with BOQ, 4D/5D planning, CAD/BIM takeoff, and regional cost items.
+* [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) ⭐ 1,544 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-02 - Open-source construction cost estimation and project management with BOQ, 4D/5D planning, CAD/BIM takeoff, and regional cost items.
 * [BidWright](https://github.com/braedonsaunders/bidwright) ⭐ 84 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-03 - Open-source construction estimating with AI intake, 2D/3D/PDF/BIM takeoff, pricing, and quotes.
-* [BeaconHS](https://github.com/braedonsaunders/beaconhs) ⭐ 14 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-30 - Open-source HSE platform for industrial construction: incidents, permits, inspections, and contractor safety.
+* [BeaconHS](https://github.com/braedonsaunders/beaconhs) ⭐ 14 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-02 - Open-source HSE platform for industrial construction: incidents, permits, inspections, and contractor safety.
 * [AASHTOWare Project SiteManager](https://www.aashtowareproject.org/smr) - Construction contract administration, tracking, reporting, and analysis.
 * [Oracle Primavera P6](https://www.oracle.com/industries/construction-engineering/primavera-p6/) - Enterprise project portfolio management and scheduling.
 * [Procore](https://www.procore.com/) - Cloud-based construction project management.
@@ -481,8 +481,8 @@
 
 ## Machine Learning & AI
 
-* [Segment Anything](https://github.com/facebookresearch/segment-anything) ⭐ 55,208 | 🐛 600 | 🌐 Jupyter Notebook | 📅 2024-09-18 - Foundation model for image segmentation workflows.
-* [Detectron2](https://github.com/facebookresearch/detectron2) ⭐ 35,015 | 🐛 600 | 🌐 Python | 📅 2026-10-27 - Object detection and segmentation library.
+* [Segment Anything](https://github.com/facebookresearch/segment-anything) ⭐ 55,213 | 🐛 599 | 🌐 Jupyter Notebook | 📅 2024-09-18 - Foundation model for image segmentation workflows.
+* [Detectron2](https://github.com/facebookresearch/detectron2) ⭐ 35,016 | 🐛 599 | 🌐 Python | 📅 2026-10-27 - Object detection and segmentation library.
 * [MMDetection](https://github.com/open-mmlab/mmdetection) ⭐ 33,063 | 🐛 1,967 | 🌐 Python | 📅 2024-08-21 - Object detection toolbox and model zoo.
 * [TensorFlow](https://www.tensorflow.org/) - Machine learning library developed by Google.
 * [PyTorch](https://pytorch.org/) - Machine learning library.
@@ -505,16 +505,16 @@
 
 ### Python
 
-* [handcalcs](https://github.com/connorferster/handcalcs) ⭐ 5,815 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - Render Python calculations as hand-calculation style LaTeX.
-* [ezdxf](https://github.com/mozman/ezdxf) ⭐ 1,553 | 🐛 13 | 🌐 Python | 📅 2026-11-29 - Read and write DXF drawings.
-* [FloPy](https://github.com/modflowpy/flopy) ⭐ 646 | 🐛 72 | 🌐 Python | 📅 2026-11-29 - Build, run, and post-process MODFLOW models.
+* [handcalcs](https://github.com/connorferster/handcalcs) ⭐ 5,815 | 🐛 4 | 🌐 Python | 📅 2026-12-01 - Render Python calculations as hand-calculation style LaTeX.
+* [ezdxf](https://github.com/mozman/ezdxf) ⭐ 1,555 | 🐛 14 | 🌐 Python | 📅 2026-11-29 - Read and write DXF drawings.
+* [FloPy](https://github.com/modflowpy/flopy) ⭐ 646 | 🐛 75 | 🌐 Python | 📅 2026-12-02 - Build, run, and post-process MODFLOW models.
 * [WNTR](https://github.com/USEPA/WNTR) ⭐ 482 | 🐛 31 | 🌐 Python | 📅 2026-11-11 - EPA Water Network Tool for Resilience for EPANET-compatible water distribution simulation under disaster scenarios.
 * [anaStruct](https://github.com/anastruct/anaStruct) ⭐ 478 | 🐛 34 | 🌐 Python | 📅 2026-11-27 - 2D frame and truss structural analysis in Python.
 * [forallpeople](https://github.com/connorferster/forallpeople) ⭐ 379 | 🐛 52 | 🌐 Python | 📅 2026-11-18 - SI units for engineering calculations.
 * [topologicpy](https://github.com/wassimj/topologicpy) ⭐ 282 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-11-29 - Python library for non-manifold topology and spatial modeling of buildings and graphs.
-* [concreteproperties](https://github.com/robbievanleeuwen/concrete-properties) ⭐ 255 | 🐛 20 | 🌐 Python | 📅 2026-09-17 - Section properties, moment-curvature, and interaction diagrams for reinforced concrete sections.
+* [concreteproperties](https://github.com/robbievanleeuwen/concrete-properties) ⭐ 256 | 🐛 20 | 🌐 Python | 📅 2026-09-17 - Section properties, moment-curvature, and interaction diagrams for reinforced concrete sections.
 * [GeoEq](https://github.com/geoeq/geoeq) ⭐ 94 | 🐛 0 | 🌐 Python | 📅 2026-07-30 - Onshore geotechnical workflow: soil classification, lab testing, SPT/CPT interpretation, foundation design, soil dynamics, and liquefaction analysis.
-* [OpenPile](https://github.com/TchilDill/openpile) ⭐ 40 | 🐛 13 | 🌐 Python | 📅 2026-11-07 - Python package for laterally and axially loaded pile calculations.
+* [OpenPile](https://github.com/TchilDill/openpile) ⭐ 41 | 🐛 13 | 🌐 Python | 📅 2026-11-07 - Python package for laterally and axially loaded pile calculations.
 * [ModifiedCamClay](https://github.com/QuantumNovice/ModifiedCamClay) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-10-28 - Modified Cam Clay constitutive model for drained and undrained triaxial loading.
 * [concrete-masonry-formulas](https://github.com/jimny2026a/concrete-masonry-formulas) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-17 - Open-sourced formulas and CSV data for concrete volume, bag yields, and brick/CMU counts (JS and Python, MIT); same math as the TrueToolCalc calculators.
 * [NumPy](https://numpy.org/) - Numerical arrays, vector operations, and matrix manipulation.
@@ -540,7 +540,7 @@
 
 ### JavaScript
 
-* [web-ifc](https://github.com/ThatOpen/engine_web-ifc) ⭐ 1,110 | 🐛 73 | 🌐 TypeScript | 📅 2026-12-01 - WebAssembly-powered library for reading and writing IFC files in browsers and Node.js.
+* [web-ifc](https://github.com/ThatOpen/engine_web-ifc) ⭐ 1,110 | 🐛 80 | 🌐 TypeScript | 📅 2026-12-02 - WebAssembly-powered library for reading and writing IFC files in browsers and Node.js.
 * [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) - Core JavaScript reference and learning material.
 * [Leaflet](https://leafletjs.com/) - Interactive web maps for GIS and infrastructure dashboards.
 * [OpenLayers](https://openlayers.org/) - Web mapping library for displaying and editing geospatial data.
@@ -588,11 +588,11 @@
 
 ### Rust
 
-* [geo](https://github.com/georust/geo) ⭐ 1,971 | 🐛 119 | 🌐 Rust | 📅 2026-11-30 - Geospatial primitives, algorithms, and geometry operations.
-* [IFC-Lite](https://github.com/LTplus-AG/ifc-lite) ⭐ 494 | 🐛 35 | 🌐 TypeScript | 📅 2026-12-01 - Open-source IFC toolkit with Rust parsing, geometry, and clash-detection crates, WebAssembly bindings, and WebGPU rendering.
+* [geo](https://github.com/georust/geo) ⭐ 1,971 | 🐛 120 | 🌐 Rust | 📅 2026-12-02 - Geospatial primitives, algorithms, and geometry operations.
+* [IFC-Lite](https://github.com/LTplus-AG/ifc-lite) ⭐ 501 | 🐛 76 | 🌐 TypeScript | 📅 2026-12-02 - Open-source IFC toolkit with Rust parsing, geometry, and clash-detection crates, WebAssembly bindings, and WebGPU rendering.
 * [gdal](https://github.com/georust/gdal) ⭐ 458 | 🐛 72 | 🌐 Rust | 📅 2026-10-14 - Rust bindings for the GDAL geospatial raster and vector library.
-* [geojson](https://github.com/georust/geojson) ⭐ 350 | 🐛 26 | 🌐 Rust | 📅 2026-11-18 - Read and write GeoJSON data.
-* [proj](https://github.com/georust/proj) ⭐ 190 | 🐛 27 | 🌐 Rust | 📅 2026-11-29 - Coordinate projection bindings for Rust.
+* [geojson](https://github.com/georust/geojson) ⭐ 350 | 🐛 26 | 🌐 Rust | 📅 2026-12-02 - Read and write GeoJSON data.
+* [proj](https://github.com/georust/proj) ⭐ 190 | 🐛 28 | 🌐 Rust | 📅 2026-11-29 - Coordinate projection bindings for Rust.
 * [ifc\_rs](https://github.com/MetabuildDev/ifc_rs) ⭐ 28 | 🐛 0 | 🌐 Rust | 📅 2025-07-17 - Rust implementation of IFC types for reading, creating, and writing IFC building models.
 * [The Rust Book](https://doc.rust-lang.org/book/) - Official Rust learning resource.
 * [nalgebra](https://www.nalgebra.rs/) - Linear algebra for engineering and scientific computing.
@@ -605,4 +605,4 @@ Contributions are welcome. Read the [contribution guidelines](contributing.md) f
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
